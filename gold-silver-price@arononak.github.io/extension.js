@@ -327,10 +327,10 @@ export default class GoldSilverPriceGnomeExtension extends Extension {
 
     _formatPanelLabel(metal, value = null) {
         if (!value) {
-            return `${metal.name} ...`;
+            return '...';
         }
 
-        return `${metal.name} ${value}$`;
+        return `${value}$`;
     }
 
     _formatMenuLabel(metal, value = null) {
